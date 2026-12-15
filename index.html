@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className+=' js';</script>
+<script>
+/* Luport: framed -> the start page brings the navigation, so hide the own one (class "embedded");
+   opened directly -> open this page in the start page viewer */
+(function(){var d=document.documentElement;if(window.self!==window.top){d.className+=' embedded';return;}
+var q=/[?&]lang=(de|en)\b/.exec(location.search);if(q)try{localStorage.setItem('luport-lang',q[1]);}catch(e){}
+if(/^https?:$/.test(location.protocol))location.replace(location.origin+'/#3d-pipeline');})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luport 3D Pipeline — KI-gesteuerte 3D-Produktion mit Blender</title>
+<meta name="description" content="Luport 3D Pipeline — AI-driven 3D production with Blender: an AI agent over MCP sets up projects, sources licence-clean assets, builds scenes and delivers verified renders.">
+<link rel="stylesheet" href="css/detail-base.css">
+<link rel="stylesheet" href="css/page.css">
+<style>
+:root{--neon:#39ff9e;--neon-2:#16e0ff;--neon-soft:rgba(57,255,158,.12)}
+.langtoggle button[aria-pressed="true"]{color:#04130c}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="topbar reveal">
+      <a class="brand" href="https://luport.de/" target="_top"><span class="dot"></span> Luport</a>
+      <div class="right"></div>
+    </div>
+    <p class="eyebrow reveal" data-lang="de">KI-gesteuerte 3D-Produktion mit Blender</p>
+    <p class="eyebrow reveal" data-lang="en">AI-driven 3D production with Blender</p>
+    <h1 class="hero reveal">
+      <span data-lang="de">Luport <span class="accent">3D Pipeline</span></span>
+      <span data-lang="en">Luport <span class="accent">3D Pipeline</span></span>
+    </h1>
+    <p class="hero-sub reveal" data-lang="de">Ein KI-Agent steuert Blender über MCP, richtet es pro Projekt ein, beschafft lizenzsaubere freie Assets, baut Szenen und liefert versionierte, geprüfte Renderings.</p>
+    <p class="hero-sub reveal" data-lang="en">An AI agent drives Blender over MCP, sets it up per project, sources licence-clean free assets, builds scenes and delivers versioned, verified renders.</p>
+    <div class="meta-row reveal"><span class="tag">// 3D</span><span class="tag">// Blender</span><span class="tag">// KI-Agent</span><span class="tag">// MCP</span></div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-num">01</span>
+      <h2 data-lang="de">Was die Pipeline macht</h2>
+      <h2 data-lang="en">What the pipeline does</h2>
+    </div>
+<div class="reveal" data-lang="de">
+<p>Ein KI-Agent steuert Blender über MCP (Model Context Protocol) und führt einen Auftrag von der Einrichtung bis zum geprüften Render. Der Agent ist austauschbar; die Pipeline legt die Abläufe, Ordner und Prüfungen fest.</p><div class="cols"><div class="box"><h3>Einrichtung pro Projekt</h3><p>Jedes Projekt bekommt ein isoliertes Blender-Profil mit gepinnten, geprüften kostenlosen Add-ons.</p></div><div class="box"><h3>Lizenzsaubere Assets</h3><p>Freie Modelle, Texturen und HDRIs aus Quellen wie Poly Haven und ambientCG, jeweils mit Herkunft, Lizenz und Prüfsumme im Manifest.</p></div><div class="box"><h3>Szenen bauen</h3><p>Der Agent baut Szene, Kamera und Licht in Blender und prüft Zwischenstände an gerenderten Bildern.</p></div><div class="box"><h3>Versionierte Renderings</h3><p>PNG-Sequenz, MP4 und Prüfsummen; jede Ausgabe in einem neuen Ordner mit Eingabesnapshot und Prüfbericht.</p></div></div>
+</div>
+<div class="reveal" data-lang="en">
+<p>An AI agent drives Blender over MCP (Model Context Protocol) and carries a job from setup to a verified render. The agent is interchangeable; the pipeline defines the workflow, folders and checks.</p><div class="cols"><div class="box"><h3>Set up per project</h3><p>Each project gets an isolated Blender profile with pinned, vetted free add-ons.</p></div><div class="box"><h3>Clean-licence assets</h3><p>Free models, textures and HDRIs from sources such as Poly Haven and ambientCG, each with origin, licence and checksum in the manifest.</p></div><div class="box"><h3>Building scenes</h3><p>The agent builds scene, camera and lighting in Blender and checks intermediate states against rendered frames.</p></div><div class="box"><h3>Versioned renders</h3><p>PNG sequence, MP4 and checksums; every output in a new folder with an input snapshot and a check report.</p></div></div>
+</div>
+
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-num">02</span>
+      <h2 data-lang="de">Ablauf</h2>
+      <h2 data-lang="en">Workflow</h2>
+    </div>
+<div class="reveal" data-lang="de">
+<ol class="steps"><li><b>Einrichten</b>Projektprofil, Add-ons und MCP-Verbindung werden eingerichtet und mit echten Funktionstests geprüft.</li><li><b>Assets beschaffen</b>Freie Quellen, Herkunft und Lizenz bleiben im Manifest erhalten.</li><li><b>Szene bauen</b>Aufbau in Blender, Kamera und Look werden an Prüfbildern abgestimmt.</li><li><b>Rendern und prüfen</b>Versionierter Render; ffprobe kontrolliert Bildrate, Bildzahl, Dauer und Auflösung, Prüfsummen halten das Ergebnis fest.</li></ol>
+</div>
+<div class="reveal" data-lang="en">
+<ol class="steps"><li><b>Set up</b>Project profile, add-ons and the MCP connection are set up and verified with real functional tests.</li><li><b>Source assets</b>Free sources; origin and licence stay in the manifest.</li><li><b>Build the scene</b>Built in Blender; camera and look are tuned against review frames.</li><li><b>Render and verify</b>Versioned render; ffprobe checks frame rate, frame count, duration and resolution, checksums pin the result.</li></ol>
+</div>
+
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-num">03</span>
+      <h2 data-lang="de">Beispiel: eine Testszene</h2>
+      <h2 data-lang="en">Example: a test scene</h2>
+    </div>
+<div class="reveal" data-lang="de">
+<p>Die Testszene „Morgen am See“ zeigt eine stilisierte Landschaft mit Holzhütte, See, gewundenem Weg und bewaldeten Bergen. Sie dient als Funktionstest der Pipeline, nicht als fertiger Film. Darunter die Entwicklung der Komposition in drei Prüfbildern.</p>
+</div>
+<div class="reveal" data-lang="en">
+<p>The test scene “Morgen am See” shows a stylised landscape with a wooden cabin, a lake, a winding path and wooded mountains. It serves as a functional test of the pipeline, not as a finished film. Below: the development of the composition in three review frames.</p>
+</div>
+<figure class="reveal">
+<video id="demo" src="media/landscape-test.mp4" poster="media/landscape-test.webp" width="1280" height="720" autoplay muted loop playsinline controls preload="metadata" aria-label="Testrendering: stilisierte Landschaft mit Hütte und See / Test render: stylised landscape with cabin and lake"></video>
+<figcaption><span data-lang="de">Testszene „Morgen am See“, 8 Sekunden, ohne Ton, hier neu kodiert auf 1280 × 720. Gerendert mit Blender 5.2.2 LTS (EEVEE). Alle Elemente wurden für diesen Test prozedural erzeugt, es wurden keine externen Assets verwendet.</span><span data-lang="en">Test scene “Morgen am See” (“Morning at the lake”), 8 seconds, no sound, re-encoded here at 1280 × 720. Rendered with Blender 5.2.2 LTS (EEVEE). All elements were created procedurally for this test; no external assets were used.</span></figcaption>
+</figure>
+<div class="series reveal">
+<figure><img src="media/composition-v001.webp" width="960" height="540" loading="lazy" alt="Prüfbild v001: erste Komposition der Landschaft / review frame v001: first composition of the landscape"><figcaption>v001</figcaption></figure>
+<figure><img src="media/composition-v002.webp" width="960" height="540" loading="lazy" alt="Prüfbild v002: überarbeitete Komposition / review frame v002: revised composition"><figcaption>v002</figcaption></figure>
+<figure><img src="media/composition-v003.webp" width="960" height="540" loading="lazy" alt="Prüfbild v003: Fassung mit See und Bergen / review frame v003: version with lake and mountains"><figcaption>v003</figcaption></figure>
+</div>
+
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-num">04</span>
+      <h2 data-lang="de">Ehrliche Grenzen</h2>
+      <h2 data-lang="en">Honest limits</h2>
+    </div>
+<div class="reveal" data-lang="de">
+<ul><li>Bisher unter <b>Linux mit Blender 5.2.2 LTS</b> getestet. Windows und macOS brauchen eigene Tests.</li><li>Es gibt <b>keine Abnahme in Filmqualität</b>: Ein bestandener Import oder Testrender beweist keine fertige Spielfilmqualität und keine vollautomatische Bearbeitung beliebiger Figuren oder Animationen.</li><li>Die Tests liefen zum Teil in kleiner Auflösung und mit wenigen Samples; Ergebnisse werden Shot für Shot geprüft.</li></ul>
+</div>
+<div class="reveal" data-lang="en">
+<ul><li>So far tested on <b>Linux with Blender 5.2.2 LTS</b>. Windows and macOS need their own tests.</li><li>There is <b>no film-quality sign-off</b>: a passed import or test render does not prove finished feature-film quality or fully automatic handling of arbitrary characters or animations.</li><li>Some tests ran at low resolution and with few samples; results are checked shot by shot.</li></ul>
+</div>
+
+  </div>
+</section>
+
+<section style="border-bottom:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-num">05</span>
+      <h2 data-lang="de">Kosten und Verfügbarkeit</h2>
+      <h2 data-lang="en">Cost and availability</h2>
+    </div>
+<div class="reveal" data-lang="de">
+<p>Die eingerichtete Basis kommt ohne Lizenz- oder Abokosten für Software und Assets aus. Hardware, Strom, Speicher und die Nutzung des KI-Modells sind davon getrennt.</p><p>Die Pipeline ist nicht öffentlich verfügbar. Bei Interesse: <a href="https://luport.de/impressum.html" target="_top">Kontakt über das Impressum</a>.</p>
+</div>
+<div class="reveal" data-lang="en">
+<p>The set-up base needs no licence or subscription costs for software and assets (“ohne Lizenz- oder Abokosten für Software und Assets”). Hardware, electricity, storage and use of the AI model are separate.</p><p>The pipeline is not publicly available. If you are interested: <a href="https://luport.de/impressum.html" target="_top">contact via the legal notice</a>.</p>
+</div>
+<p class="fine reveal">Nicht mit der Blender Foundation verbunden. Blender ist eine Marke der Blender Foundation.<br>Not affiliated with the Blender Foundation. Blender is a trademark of the Blender Foundation.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-lang="de">Luport 3D Pipeline — Nicht mit der Blender Foundation verbunden. Blender ist eine Marke der Blender Foundation.</span>
+    <span data-lang="en">Luport 3D Pipeline — Not affiliated with the Blender Foundation. Blender is a trademark of the Blender Foundation.</span>
+    <p class="legal-links"><span data-lang="de"><a href="https://luport.de/impressum.html" target="_top">Impressum</a> · <a href="https://luport.de/datenschutz.html" target="_top">Datenschutz</a></span><span data-lang="en"><a href="https://luport.de/impressum.html" target="_top">Legal notice</a> · <a href="https://luport.de/datenschutz.html" target="_top">Privacy</a></span></p>
+  </div>
+</footer>
+
+<script>
+/* language follows the Luport host page (no switch of its own) */
+function setLang(l){document.documentElement.lang=l;}
+try{var _l=localStorage.getItem('luport-lang');if(_l==='de'||_l==='en')setLang(_l);}catch(e){}
+function localHost(h){return h==='localhost'||h==='127.0.0.1'||h==='[::1]';}
+function fromParent(e){return e.source===parent&&(e.origin===location.origin||(location.protocol==='file:'&&e.origin==='null'));}
+window.addEventListener('message',function(e){
+  if(!e.data||!fromParent(e))return;
+  if(e.data.type==='luport:lang'&&(e.data.lang==='de'||e.data.lang==='en'))setLang(e.data.lang);
+  if(e.data.type==='luport:measure')send();
+});
+/* report own height to the host page so the iframe can size itself (no inner scrollbar) */
+function send(){
+  if(window.self===window.top)return;
+  var h=Math.max(document.documentElement.scrollHeight,document.body?document.body.scrollHeight:0,
+                 document.documentElement.offsetHeight,document.body?document.body.offsetHeight:0);
+  try{parent.postMessage({type:'luport:height',h:h,height:h},(/^https?:$/.test(location.protocol)?location.origin:'*'));}catch(e){}
+}
+window.addEventListener('load',send);
+window.addEventListener('resize',send);
+if('ResizeObserver' in window){try{new ResizeObserver(send).observe(document.documentElement);}catch(e){}}
+send();
+/* reveal on scroll */
+(function(){
+  var els=[].slice.call(document.querySelectorAll('.reveal'));
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.08});
+  els.forEach(function(e){io.observe(e);});
+})();
+(function(){
+  var v=document.getElementById('demo');
+  if(v&&window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause();}
+})();
+</script>
+</body>
+</html>
