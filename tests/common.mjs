@@ -63,8 +63,8 @@ export function commonChecks({ redirect, parentTarget }) {
   });
 
   test('README: Urheberhinweis, .gitignore mit .env', () => {
-    assert.match(read('README.md'), /© Fabrizio La Verde \/ Luport\. Alle Rechte vorbehalten\./);
-    assert.match(read('README.md'), /© Fabrizio La Verde \/ Luport\. All rights reserved\./);
+    assert.match(read('README.md'), /© Luport\. Alle Rechte vorbehalten\./);
+    assert.match(read('README.md'), /© Luport\. All rights reserved\./);
     assert.match(read('.gitignore'), /^\.env$/m);
   });
 
