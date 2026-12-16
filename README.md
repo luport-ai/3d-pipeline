@@ -5,7 +5,7 @@ Project page for the Luport 3D Pipeline, static, no external requests. The code 
 
 - Wird als GitHub Project Page unter https://ai.luport.de/3d-pipeline/ bereitgestellt (keine CNAME-Datei; die Domain hängt an luport-ai.github.io).
 - Dateien: `index.html`, `css/`, `media/`. Alle Pfade relativ.
-- Medien (Quelle: selbst erzeugte, prozedurale Testszene „Morgen am See“, Herkunft laut ihrer SOURCES.md): `landscape-test.webp` (Titelbild und Poster, aus dem Render-PNG), `landscape-test.mp4` (8 s, ohne Ton, neu kodiert auf 1280 × 720), `composition-v001…v003.webp` (Prüfbilder).
+- Medien (Quelle: selbst erzeugte, prozedurale Testszene „Morgen am See“, Herkunft laut ihrer SOURCES.md): `landscape-test.webp` (Titelbild und Poster, aus dem Render-PNG), `landscape-test.mp4` (8 s, ohne Ton, neu kodiert auf 1280 × 720).
 - Lokal ansehen: `python3 -m http.server` im Ordner. Tests: `npm test`.
 
 Adresse / URL: https://ai.luport.de/3d-pipeline/

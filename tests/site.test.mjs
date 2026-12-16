@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { commonChecks, read, size, walk } from './common.mjs';
+import { commonChecks, read, root, size, walk } from './common.mjs';
 
 commonChecks({ redirect: "location.replace(location.origin+'/#3d-pipeline')", parentTarget: 'location.origin' });
 
@@ -37,11 +37,11 @@ test('ehrliche Grenzen: Linux, Blender 5.2.2, keine Filmqualität; Kosten nur wi
 });
 
 test('Medien: nur die freigegebenen Dateien, Größen eingehalten', () => {
-  const files = walk().filter((f) => /\.(png|jpe?g|webp|gif|mp4|svg)$/i.test(f)).map((f) => f.replace(/.*\/3d-pipeline\//, ''));
-  assert.deepEqual(files.sort(), ['media/composition-v001.webp', 'media/composition-v002.webp', 'media/composition-v003.webp', 'media/landscape-test.mp4', 'media/landscape-test.webp']);
+  // Pfade relativ zum Repo, damit der Test nicht vom Namen des Ordners abhängt
+  const files = walk().filter((f) => /\.(png|jpe?g|webp|gif|mp4|svg)$/i.test(f)).map((f) => f.slice(root.length + 1));
+  assert.deepEqual(files.sort(), ['media/landscape-test.mp4', 'media/landscape-test.webp']);
   assert.ok(size('media/landscape-test.webp') <= 300 * 1024);
   assert.ok(size('media/landscape-test.mp4') <= 2 * 1024 * 1024);
-  for (const n of [1, 2, 3]) assert.ok(size(`media/composition-v00${n}.webp`) <= 150 * 1024);
 });
 
 test('Video: stumm, Schleife, playsinline, Poster, alle Bilder mit Alt-Text', () => {
@@ -51,8 +51,8 @@ test('Video: stumm, Schleife, playsinline, Poster, alle Bilder mit Alt-Text', ()
   assert.ok(h.includes('src="media/landscape-test.mp4"'));
   assert.ok(!/<video[^>]*\bautoplay\b[^>]*>(?![^<]*muted)/.test(h) || v.includes('muted'));
   for (const m of h.matchAll(/<img\b[^>]*>/g)) assert.match(m[0], /alt="[^"]+"/);
-  assert.match(h, /composition-v001\.webp/);
-  assert.match(h, /composition-v003\.webp/);
+  // die Seite zeigt nur das Video, keine Reihe mit Prüfbildern
+  assert.ok(!/composition-v0|class="series/.test(h));
 });
 
 test('Herkunft der Beispielszene: prozedural, keine externen Assets', () => {
