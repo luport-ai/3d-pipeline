@@ -5,3 +5,7 @@ node_modules/
 Thumbs.db
 *~
 *.swp
+
+# Agent-Anweisungen nur lokal, nie in öffentliche Repos
+AGENTS.md
+CLAUDE.md
