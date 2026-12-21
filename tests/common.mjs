@@ -38,7 +38,7 @@ export function commonChecks({ redirect, parentTarget }) {
     const h = read('index.html');
     assert.match(h, /<a class="brand" href="https:\/\/luport\.de\/" target="_top">/);
     assert.ok(h.includes('href="https://luport.de/impressum.html" target="_top"'));
-    assert.ok(h.includes('href="https://luport.de/datenschutz.html" target="_top"'));
+    assert.ok(h.includes('href="https://luport.de/privacy.html" target="_top"'));
   });
 
   test('DE und EN gleich oft vorhanden', () => {

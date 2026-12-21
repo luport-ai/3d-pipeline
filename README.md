@@ -10,7 +10,7 @@ Project page for the Luport 3D Pipeline, static, no external requests. The code 
 
 Adresse / URL: https://ai.luport.de/3d-pipeline/
 
-Impressum und Datenschutz: https://luport.de/impressum.html, https://luport.de/datenschutz.html
+Impressum und Datenschutz: https://luport.de/impressum.html, https://luport.de/privacy.html
 
 © Luport. Alle Rechte vorbehalten. Der Code und die Inhalte dieses Repos sind öffentlich einsehbar, aber nicht frei lizenziert.
 © Luport. All rights reserved. The code and content of this repo are publicly viewable but not freely licensed.
